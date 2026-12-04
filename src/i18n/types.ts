@@ -115,5 +115,6 @@ export interface Translations {
     openSource: string;
     privacy: string;
     github: string;
+    product: string;
   };
 }

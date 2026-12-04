@@ -1,6 +1,6 @@
 # Self-Hosting, Deployment, Key Rotation & Rollback Guide
 
-Karzoun Seal requires no databases, KV namespaces, object storage, or external APIs. You can deploy it to **Cloudflare Workers** under a single origin (recommended) or run it anywhere using **Docker**.
+Karzoun Seal requires no databases, KV namespaces, object storage, or external APIs. The public instance is [https://seal.karzoun.app](https://seal.karzoun.app). You can deploy your own copy to **Cloudflare Workers** under a single origin or run it anywhere using **Docker**.
 
 ---
 

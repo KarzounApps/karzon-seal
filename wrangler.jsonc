@@ -12,7 +12,7 @@
   "observability": {
     "enabled": false,
   },
-  "workers_dev": true,
+  "workers_dev": false,
   "routes": [
     {
       "pattern": "seal.karzoun.app",

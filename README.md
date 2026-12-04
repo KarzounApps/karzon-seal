@@ -2,7 +2,9 @@
 
 **Stateless, open-source secret sharing through encrypted, self-contained, expiring links.**
 
-Built by **Karzoun Chat** as a safer, zero-storage alternative to sending passwords, API keys, access tokens, and credentials through chat or email.
+Built by **[Karzoun Chat](https://karzoun.com)** as a safer, zero-storage alternative to sending passwords, API keys, access tokens, and credentials through chat or email.
+
+**Live:** [https://seal.karzoun.app](https://seal.karzoun.app) · **Source:** [github.com/KarzounApps/karzon-seal](https://github.com/KarzounApps/karzon-seal)
 
 [العربية (README.ar.md)](./README.ar.md) · [Architecture](./docs/ARCHITECTURE.md) · [Threat Model](./docs/THREAT_MODEL.md) · [Self-Hosting & Key Rotation](./docs/SELF_HOSTING.md) · [Security Policy](./SECURITY.md)
 
@@ -50,7 +52,7 @@ sequenceDiagram
     Browser->>Worker: POST /api/seal { secret, ttlSeconds }
     Worker->>Worker: Generate 96-bit nonce & encrypt (AES-256-GCM + AAD)
     Worker-->>Browser: 200 OK { token, expiresAt } (Cache-Control: no-store)
-    Browser-->>Sender: Display https://example.com/#/secret/TOKEN
+    Browser-->>Sender: Display https://seal.karzoun.app/#/secret/TOKEN
 
     Sender-->>Recipient: Share link via chat or email
     Recipient->>Browser: Open link (token stays in URL fragment)

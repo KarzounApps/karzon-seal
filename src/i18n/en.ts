@@ -172,5 +172,6 @@ export const en: Translations = {
     openSource: 'MIT Open Source',
     privacy: 'Privacy & Security',
     github: 'Source on GitHub',
+    product: 'Karzoun Chat',
   },
 };

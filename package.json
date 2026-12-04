@@ -3,6 +3,14 @@
   "version": "1.0.0",
   "description": "Stateless, open-source secret sharing application with encrypted, expiring links — built by Karzoun Chat.",
   "license": "MIT",
+  "homepage": "https://seal.karzoun.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KarzounApps/karzon-seal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KarzounApps/karzon-seal/issues"
+  },
   "private": false,
   "type": "module",
   "engines": {

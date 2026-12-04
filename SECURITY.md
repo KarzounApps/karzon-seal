@@ -15,7 +15,7 @@ Security fixes are applied to the latest release on the `main` branch.
 If you discover a security vulnerability in Karzoun Seal, please report it privately using one of the following channels:
 
 1. **GitHub Private Vulnerability Reporting**: Use the **Security -> Advisories -> Report a vulnerability** button on the repository.
-2. **Direct Contact**: Email the Karzoun Chat security team at `security@karzon.chat` (replace with your organization's security contact when self-hosting or forking).
+2. **Direct Contact**: Email the Karzoun team at [support@karzoun.com](mailto:support@karzoun.com). Self-hosted forks should use their own security contact instead.
 
 Please include:
 

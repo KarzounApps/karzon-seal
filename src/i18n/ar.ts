@@ -170,5 +170,6 @@ export const ar: Translations = {
     openSource: 'مفتوح المصدر (MIT)',
     privacy: 'الخصوصية والأمان',
     github: 'الشيفرة على GitHub',
+    product: 'كرزون شات',
   },
 };

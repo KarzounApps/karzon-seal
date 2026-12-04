@@ -2,7 +2,9 @@
 
 **تطبيق ويب مفتوح المصدر وخالٍ تماماً من التخزين لمشاركة البيانات الحساسة عبر روابط مشفّرة ومؤقتة وذاتية الاحتواء.**
 
-من تطوير **كرزون شات (Karzoun Chat)** كبديل أكثر أماناً لإرسال كلمات المرور ومفاتيح الـ API ورموز الوصول عبر تطبيقات المحادثة أو البريد الإلكتروني.
+من تطوير **[كرزون شات (Karzoun Chat)](https://karzoun.com)** كبديل أكثر أماناً لإرسال كلمات المرور ومفاتيح الـ API ورموز الوصول عبر تطبيقات المحادثة أو البريد الإلكتروني.
+
+**النسخة الحية:** [https://seal.karzoun.app](https://seal.karzoun.app) · **الشيفرة:** [github.com/KarzounApps/karzon-seal](https://github.com/KarzounApps/karzon-seal)
 
 [English (README.md)](./README.md) · [المعمارية](./docs/ARCHITECTURE.md) · [نموذج التهديدات](./docs/THREAT_MODEL.md) · [الاستضافة الذاتية وتدوير المفاتيح](./docs/SELF_HOSTING.md) · [سياسة الأمان](./SECURITY.md)
 

@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "karzon-seal",
+  "main": "worker/index.ts",
+  "compatibility_date": "2025-05-01",
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "single-page-application",
+  },
+  "observability": {
+    "enabled": false,
+  },
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "seal.karzoun.app",
+      "custom_domain": true,
+    },
+  ],
+  "vars": {
+    "MAX_SECRET_BYTES": "2048",
+    "ACTIVE_KEY_ID": "k1",
+  },
+}

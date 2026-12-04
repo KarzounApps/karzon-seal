@@ -1,0 +1,20 @@
+services:
+  karzon-seal:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - '${PORT:-8787}:8787'
+    environment:
+      HOST: '0.0.0.0'
+      PORT: '8787'
+      MASTER_ENCRYPTION_KEY: '${MASTER_ENCRYPTION_KEY:?Set MASTER_ENCRYPTION_KEY (generate with: pnpm run generate:key)}'
+      ACTIVE_KEY_ID: '${ACTIVE_KEY_ID:-k1}'
+      ENCRYPTION_KEYS: '${ENCRYPTION_KEYS:-}'
+      MAX_SECRET_BYTES: '${MAX_SECRET_BYTES:-2048}'
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped

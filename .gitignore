@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local secrets & environment files
+.env
+.env.local
+.env.*.local
+.dev.vars
+.dev.vars.*
+
+# Cloudflare Wrangler
+.wrangler/
+
+# Testing artifacts
+coverage/
+playwright-report/
+test-results/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

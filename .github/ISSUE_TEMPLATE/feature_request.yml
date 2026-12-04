@@ -1,0 +1,26 @@
+name: Feature Request
+description: Propose an improvement that preserves Karzon Seal's stateless, zero-storage architecture
+title: '[Feature]: '
+labels: ['enhancement']
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: Explain the problem this improvement solves.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the simplest design that fits Karzon Seal's stateless architecture.
+    validations:
+      required: true
+  - type: checkboxes
+    id: stateless-check
+    attributes:
+      label: Architecture alignment
+      options:
+        - label: This proposal introduces zero persistent storage (no DB, Redis, KV, D1, R2, or accounts).
+          required: true

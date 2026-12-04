@@ -1,16 +1,16 @@
 # Threat Model
 
-This document outlines the assets protected by **Karzon Seal**, the security boundaries of its stateless design, anticipated threats, implemented mitigations, and explicit non-goals.
+This document outlines the assets protected by **Karzoun Seal**, the security boundaries of its stateless design, anticipated threats, implemented mitigations, and explicit non-goals.
 
 ## Assets & Trust Boundaries
 
 The primary assets are the **plaintext secret** supplied by the sender, the **master encryption key(s)** held exclusively in server-side environment secrets, and the **integrity of expiration timestamps** embedded within tokens.
 
-The trust boundary separates untrusted clients and networks from the trusted Cloudflare Worker (or self-hosted container) runtime. Plaintext secrets cross from the client to the server over HTTPS during `POST /api/seal` and return to the recipient over HTTPS during `POST /api/unseal`. Accordingly, **the operator and hosting runtime are trusted during those requests**; Karzon Seal is **not** end-to-end encrypted or zero-knowledge.
+The trust boundary separates untrusted clients and networks from the trusted Cloudflare Worker (or self-hosted container) runtime. Plaintext secrets cross from the client to the server over HTTPS during `POST /api/seal` and return to the recipient over HTTPS during `POST /api/unseal`. Accordingly, **the operator and hosting runtime are trusted during those requests**; Karzoun Seal is **not** end-to-end encrypted or zero-knowledge.
 
 ## Threats & Mitigations
 
-| Threat                                               | Mitigation in Karzon Seal                                                                                                                                                                                                                                            |
+| Threat                                               | Mitigation in Karzoun Seal                                                                                                                                                                                                                                            |
 | ---------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Token tampering or expiration extension**          | `AES-256-GCM` authenticated encryption protects both ciphertext and the unencrypted header prefix (`version`, `kid`, `iv`) as AAD. Any single-bit alteration fails tag verification with a uniform `400 INVALID_TOKEN` response.                                     |
 | **Nonce reuse under AES-GCM**                        | Every `sealSecret` invocation generates a fresh 96-bit nonce via `crypto.getRandomValues`. Regular key rotation limits total encryptions per key well below NIST SP 800-38D bounds.                                                                                  |
@@ -25,7 +25,7 @@ The trust boundary separates untrusted clients and networks from the trusted Clo
 
 ## Explicit Non-Goals & Residual Risks
 
-Because Karzon Seal intentionally stores zero user data, several behaviors are inherent trade-offs rather than bugs. First, **single-use ("burn after reading") links are excluded**; anyone holding a valid link can decrypt it multiple times until the server-enforced expiration time passes. Second, **expiration cannot retract already copied secrets** from a recipient's clipboard, screenshots, or local files. Third, **infrastructure providers** (such as Cloudflare edge nodes or self-hosted reverse proxies) still observe standard network metadata including source IP addresses and request timing.
+Because Karzoun Seal intentionally stores zero user data, several behaviors are inherent trade-offs rather than bugs. First, **single-use ("burn after reading") links are excluded**; anyone holding a valid link can decrypt it multiple times until the server-enforced expiration time passes. Second, **expiration cannot retract already copied secrets** from a recipient's clipboard, screenshots, or local files. Third, **infrastructure providers** (such as Cloudflare edge nodes or self-hosted reverse proxies) still observe standard network metadata including source IP addresses and request timing.
 
 ## Recommended Edge Rate Limiting (Without Application Storage)
 
@@ -38,4 +38,4 @@ For Docker self-hosting behind Nginx, Caddy, or Traefik, apply equivalent revers
 
 ## Audit Status
 
-Karzon Seal includes automated unit, cryptographic, API security, and Playwright end-to-end tests, but has **not** been independently audited by a third-party security firm.
+Karzoun Seal includes automated unit, cryptographic, API security, and Playwright end-to-end tests, but has **not** been independently audited by a third-party security firm.

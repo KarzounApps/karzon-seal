@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test.describe('Karzon Seal end-to-end workflows', () => {
+test.describe('Karzoun Seal end-to-end workflows', () => {
   test('creates a secret link in URL fragment, never auto-decrypts, and renders plaintext safely', async ({
     page,
   }) => {

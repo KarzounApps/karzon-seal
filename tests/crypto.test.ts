@@ -17,7 +17,7 @@ function makeKeyring(
   return { activeKeyId, keys };
 }
 
-describe('Karzon Seal cryptographic engine (AES-256-GCM)', () => {
+describe('Karzoun Seal cryptographic engine (AES-256-GCM)', () => {
   it('seals and unseals ASCII, multiline, and Arabic UTF-8 secrets', async () => {
     const keyring = makeKeyring();
     const secrets = [

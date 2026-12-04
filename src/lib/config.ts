@@ -4,7 +4,7 @@ export const DEFAULT_MAX_SECRET_BYTES = Number.parseInt(
 );
 
 export const GITHUB_REPO_URL =
-  import.meta.env.VITE_GITHUB_REPO_URL ?? 'https://github.com/MuhammadKarzoun/karzon-seal';
+  import.meta.env.VITE_GITHUB_REPO_URL ?? 'https://github.com/KarzounApps/karzon-seal';
 
 export const ALLOWED_TTL_SECONDS = [3600, 21600, 43200, 86400] as const;
 export type AllowedTtlSeconds = (typeof ALLOWED_TTL_SECONDS)[number];

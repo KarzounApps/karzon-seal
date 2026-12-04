@@ -1,6 +1,6 @@
 # Self-Hosting, Deployment, Key Rotation & Rollback Guide
 
-Karzon Seal requires no databases, KV namespaces, object storage, or external APIs. You can deploy it to **Cloudflare Workers** under a single origin (recommended) or run it anywhere using **Docker**.
+Karzoun Seal requires no databases, KV namespaces, object storage, or external APIs. You can deploy it to **Cloudflare Workers** under a single origin (recommended) or run it anywhere using **Docker**.
 
 ---
 
@@ -55,7 +55,7 @@ curl -sS https://your-domain.example/api/health
 
 ## Zero-Downtime Encryption Key Rotation
 
-Karzon Seal embeds a short key identifier (`kid`) in every versioned token header so you can rotate keys without invalidating active links (maximum link lifetime is 24 hours).
+Karzoun Seal embeds a short key identifier (`kid`) in every versioned token header so you can rotate keys without invalidating active links (maximum link lifetime is 24 hours).
 
 ### Step 1: Generate a New Key
 

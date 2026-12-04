@@ -1,6 +1,6 @@
-# Contributing to Karzon Seal
+# Contributing to Karzoun Seal
 
-Thank you for your interest in contributing to **Karzon Seal**! We welcome bug reports, security improvements, accessibility refinements, translation improvements, and pull requests.
+Thank you for your interest in contributing to **Karzoun Seal**! We welcome bug reports, security improvements, accessibility refinements, translation improvements, and pull requests.
 
 ## Core Design Principles
 

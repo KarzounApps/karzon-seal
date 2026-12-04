@@ -1,9 +1,14 @@
+/* Karzoun brand font (Cairo), self-hosted so the CSP can keep font-src 'self'. */
+@import '@fontsource/cairo/400.css';
+@import '@fontsource/cairo/500.css';
+@import '@fontsource/cairo/600.css';
+@import '@fontsource/cairo/700.css';
 @import 'tailwindcss';
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  /* Karzon Chat official brand palette */
+  /* Karzoun Chat official brand palette */
   --color-kz-blue: #3078e4;
   --color-kz-blue-deep: #255eb2;
   --color-kz-blue-btn: #2766c4;
@@ -33,7 +38,7 @@
   --color-kz-slate: #305460;
   --color-kz-slate-muted: #526d77;
 
-  /* Dark mode official Karzon midnight navy surfaces */
+  /* Dark mode official Karzoun midnight navy surfaces */
   --color-kz-navy-deepest: #050b14;
   --color-kz-navy: #080f1a;
   --color-kz-navy-card: #0c1829;
@@ -44,12 +49,8 @@
 @layer base {
   :root {
     color-scheme: light;
-    --font-sans:
-      ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
-      'Helvetica Neue', Arial, sans-serif;
-    --font-arabic:
-      'Segoe UI', 'SF Pro Arabic', 'Geeza Pro', 'Noto Sans Arabic', Tahoma, Arial, system-ui,
-      sans-serif;
+    --font-sans: 'Cairo', sans-serif;
+    --font-arabic: 'Cairo', sans-serif;
     --font-mono:
       ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
       monospace;
@@ -65,6 +66,14 @@
 
   html[dir='rtl'] {
     font-family: var(--font-arabic);
+  }
+
+  input,
+  button,
+  textarea,
+  select,
+  option {
+    font-family: inherit;
   }
 
   code,

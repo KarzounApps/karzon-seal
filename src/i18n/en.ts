@@ -2,17 +2,17 @@ import type { Translations } from './types';
 
 export const en: Translations = {
   meta: {
-    appName: 'Karzon Seal',
-    brandPrimary: 'Karzon',
+    appName: 'Karzoun Seal',
+    brandPrimary: 'Karzoun',
     brandBadge: 'SEAL',
-    appByline: 'by Karzon Chat',
-    pageTitleCreate: 'Karzon Seal — Encrypted, Expiring Secret Links',
-    pageTitleReveal: 'Reveal Secret — Karzon Seal',
-    pageTitlePrivacy: 'Privacy & Security — Karzon Seal',
+    appByline: 'by Karzoun Chat',
+    pageTitleCreate: 'Karzoun Seal — Encrypted, Expiring Secret Links',
+    pageTitleReveal: 'Reveal Secret — Karzoun Seal',
+    pageTitlePrivacy: 'Privacy & Security — Karzoun Seal',
   },
   nav: {
     skipToContent: 'Skip to main content',
-    homeAriaLabel: 'Karzon Seal home',
+    homeAriaLabel: 'Karzoun Seal home',
     privacyLink: 'Privacy & Security',
     githubLink: 'GitHub',
     switchToLight: 'Switch to light mode',
@@ -100,7 +100,7 @@ export const en: Translations = {
     createNewButton: 'Create a New Secret Link',
   },
   howItWorks: {
-    title: 'How Karzon Seal works',
+    title: 'How Karzoun Seal works',
     steps: [
       {
         title: '1. Seal with AES-256-GCM',
@@ -121,15 +121,15 @@ export const en: Translations = {
     privacyCta: 'Read our full Privacy & Security transparency guide',
   },
   privacy: {
-    backToApp: 'Back to Karzon Seal',
+    backToApp: 'Back to Karzoun Seal',
     badge: 'Transparency & Security Architecture',
     title: 'Privacy & Security',
     subtitle:
-      'Plain, honest documentation of what Karzon Seal protects, how it works, and its exact security boundaries.',
+      'Plain, honest documentation of what Karzoun Seal protects, how it works, and its exact security boundaries.',
     sections: {
       statelessTitle: 'Completely stateless — zero user data storage',
       statelessBody:
-        'Karzon Seal runs without a database, Redis, KV store, file storage, user accounts, sessions, cookies, analytics, or third-party scripts. Secrets, generated tokens, and sharing history are never persisted by the application or written to application logs.',
+        'Karzoun Seal runs without a database, Redis, KV store, file storage, user accounts, sessions, cookies, analytics, or third-party scripts. Secrets, generated tokens, and sharing history are never persisted by the application or written to application logs.',
       howTokensWorkTitle: 'Self-contained encrypted links',
       howTokensWorkBody:
         'When you create a link, the server encrypts your secret alongside its expiration timestamp using AES-256-GCM with a freshly generated 96-bit nonce and a server-side master encryption key. The resulting Base64URL token is placed in the URL fragment (#/secret/...), which browsers do not transmit in standard HTTP GET requests or referrer headers.',
@@ -140,13 +140,13 @@ export const en: Translations = {
         'Multiple reads before expiration: Because the architecture has zero persistent state, links are intentionally not single-use and can be opened multiple times until they expire.',
         'Expiration stops future retrieval only: Once a recipient views or copies a secret, expiration cannot erase copies they already saved.',
         'Master key risk: If an encryption key were compromised, unexpired or previously captured tokens encrypted with that key could be decrypted. Versioned tokens support regular key rotation.',
-        'Operational infrastructure metadata: While Karzon Seal stores no user data, hosting and network infrastructure (such as Cloudflare edge networks or self-hosted reverse proxies) may process standard operational metadata like IP addresses and TLS connection logs.',
+        'Operational infrastructure metadata: While Karzoun Seal stores no user data, hosting and network infrastructure (such as Cloudflare edge networks or self-hosted reverse proxies) may process standard operational metadata like IP addresses and TLS connection logs.',
       ],
       bestPracticesTitle: 'Recommended usage practices',
       bestPracticesItems: [
         'Choose the shortest expiration window your recipient reasonably needs.',
         'Rotate credentials immediately if a secret link is sent to the wrong person or channel.',
-        'Self-host Karzon Seal on your own Cloudflare account or Docker host for internal organizational use.',
+        'Self-host Karzoun Seal on your own Cloudflare account or Docker host for internal organizational use.',
       ],
     },
   },
@@ -168,7 +168,7 @@ export const en: Translations = {
     NETWORK_ERROR: 'Unable to reach the server. Check your connection and try again.',
   },
   footer: {
-    tagline: 'Karzon Seal — Built by Karzon Chat for simple, stateless secret sharing.',
+    tagline: 'Karzoun Seal — Built by Karzoun Chat for simple, stateless secret sharing.',
     openSource: 'MIT Open Source',
     privacy: 'Privacy & Security',
     github: 'Source on GitHub',

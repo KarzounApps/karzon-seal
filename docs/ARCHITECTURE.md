@@ -1,6 +1,6 @@
-# Karzon Seal Architecture
+# Karzoun Seal Architecture
 
-Karzon Seal is designed around a single guiding constraint: **zero persistent user data storage**. Every secret, along with its server-enforced expiration timestamp, is encapsulated inside an authenticated, encrypted token carried in the sharing URL fragment. Because no state exists on the server, the application scales horizontally without databases, caches, coordination, or background cleanup jobs.
+Karzoun Seal is designed around a single guiding constraint: **zero persistent user data storage**. Every secret, along with its server-enforced expiration timestamp, is encapsulated inside an authenticated, encrypted token carried in the sharing URL fragment. Because no state exists on the server, the application scales horizontally without databases, caches, coordination, or background cleanup jobs.
 
 ## System Topology
 
@@ -41,7 +41,7 @@ Inside the AES-256-GCM ciphertext, the plaintext buffer has a compact fixed head
 | `8`    | `8`                         | `createdAtMs` | Unsigned 64-bit big-endian Unix timestamp (milliseconds) |
 | `16`   | `N` (`1..MAX_SECRET_BYTES`) | `secretBytes` | UTF-8 encoded secret content                             |
 
-When an optional sanitized filename is provided (e.g., from client-side small text-file import such as `aws_accessKeys.csv`), Karzon Seal emits a `v2` (`0x02`) token whose encrypted plaintext inserts `filenameLen (1B) || filenameUtf8` between `createdAtMs` and `secretBytes`. Both the filename and content remain fully encrypted and authenticated inside AES-256-GCM, and `v1` tokens remain fully backward-compatible for unsealing.
+When an optional sanitized filename is provided (e.g., from client-side small text-file import such as `aws_accessKeys.csv`), Karzoun Seal emits a `v2` (`0x02`) token whose encrypted plaintext inserts `filenameLen (1B) || filenameUtf8` between `createdAtMs` and `secretBytes`. Both the filename and content remain fully encrypted and authenticated inside AES-256-GCM, and `v1` tokens remain fully backward-compatible for unsealing.
 
 Passing the entire unencrypted prefix (`version || kidLen || kid || iv`) as **Additional Authenticated Data (AAD)** guarantees that modifying the version byte, swapping the key identifier, or altering the nonce causes AES-GCM authentication to fail immediately before any plaintext is released.
 

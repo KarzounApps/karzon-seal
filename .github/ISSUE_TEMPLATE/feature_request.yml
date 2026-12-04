@@ -1,5 +1,5 @@
 name: Feature Request
-description: Propose an improvement that preserves Karzon Seal's stateless, zero-storage architecture
+description: Propose an improvement that preserves Karzoun Seal's stateless, zero-storage architecture
 title: '[Feature]: '
 labels: ['enhancement']
 body:
@@ -14,7 +14,7 @@ body:
     id: proposal
     attributes:
       label: Proposed solution
-      description: Describe the simplest design that fits Karzon Seal's stateless architecture.
+      description: Describe the simplest design that fits Karzoun Seal's stateless architecture.
     validations:
       required: true
   - type: checkboxes

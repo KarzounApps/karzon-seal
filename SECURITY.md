@@ -12,10 +12,10 @@ Security fixes are applied to the latest release on the `main` branch.
 
 **Please do not report security vulnerabilities through public GitHub issues, discussions, or pull requests.**
 
-If you discover a security vulnerability in Karzon Seal, please report it privately using one of the following channels:
+If you discover a security vulnerability in Karzoun Seal, please report it privately using one of the following channels:
 
 1. **GitHub Private Vulnerability Reporting**: Use the **Security -> Advisories -> Report a vulnerability** button on the repository.
-2. **Direct Contact**: Email the Karzon Chat security team at `security@karzon.chat` (replace with your organization's security contact when self-hosting or forking).
+2. **Direct Contact**: Email the Karzoun Chat security team at `security@karzon.chat` (replace with your organization's security contact when self-hosting or forking).
 
 Please include:
 
@@ -32,7 +32,7 @@ Please include:
 
 ## Security Scope & Honest Limitations
 
-Karzon Seal is a **stateless, server-encrypted** secret-sharing service. By design:
+Karzoun Seal is a **stateless, server-encrypted** secret-sharing service. By design:
 
 - The server briefly processes plaintext secrets in memory during `POST /api/seal` and `POST /api/unseal`. It is **not** end-to-end encrypted or zero-knowledge.
 - Links can be opened multiple times until expiration because the service retains zero persistent state.

@@ -1,8 +1,8 @@
-# Karzon Seal
+# Karzoun Seal
 
 **Stateless, open-source secret sharing through encrypted, self-contained, expiring links.**
 
-Built by **Karzon Chat** as a safer, zero-storage alternative to sending passwords, API keys, access tokens, and credentials through chat or email.
+Built by **Karzoun Chat** as a safer, zero-storage alternative to sending passwords, API keys, access tokens, and credentials through chat or email.
 
 [العربية (README.ar.md)](./README.ar.md) · [Architecture](./docs/ARCHITECTURE.md) · [Threat Model](./docs/THREAT_MODEL.md) · [Self-Hosting & Key Rotation](./docs/SELF_HOSTING.md) · [Security Policy](./SECURITY.md)
 
@@ -68,9 +68,9 @@ For full binary token format details and module boundaries, see [docs/ARCHITECTU
 
 ## Security & Privacy Transparency
 
-Karzon Seal intentionally avoids misleading privacy claims. Please understand its exact security boundaries:
+Karzoun Seal intentionally avoids misleading privacy claims. Please understand its exact security boundaries:
 
-- **Zero persistent user storage**: Karzon Seal never persists secrets, tokens, or sharing history in databases, browser storage, or application logs.
+- **Zero persistent user storage**: Karzoun Seal never persists secrets, tokens, or sharing history in databases, browser storage, or application logs.
 - **Not end-to-end encrypted or zero-knowledge**: The server processes plaintext secrets briefly in memory during `POST /api/seal` and `POST /api/unseal`.
 - **Bearer-link model & multi-read**: Anyone possessing a valid link can retrieve its secret before expiration, and links can be opened multiple times prior to expiration (single-use is intentionally excluded to keep the system completely stateless).
 - **Expiration boundaries**: Expiration blocks future retrieval through the service but cannot erase information already viewed or copied by a recipient.
@@ -92,7 +92,7 @@ See [docs/THREAT_MODEL.md](./docs/THREAT_MODEL.md) for a complete analysis.
 ### Installation
 
 ```bash
-git clone https://github.com/MuhammadKarzoun/karzon-seal.git
+git clone https://github.com/KarzounApps/karzon-seal.git
 cd karzon-seal
 pnpm install
 ```
@@ -140,7 +140,7 @@ pnpm run dev:web
 | `ACTIVE_KEY_ID`         | Worker Var                                  | `k1`                                         | Identifier (`1..32` chars, `[A-Za-z0-9_-]`) of the key used to seal new tokens.        |
 | `ENCRYPTION_KEYS`       | Worker Secret (optional, key rotation mode) | —                                            | JSON object mapping key IDs to 256-bit Base64URL keys, e.g. `{"k2":"...","k1":"..."}`. |
 | `MAX_SECRET_BYTES`      | Worker Var                                  | `2048`                                       | Maximum secret size in UTF-8 bytes (`64`–`16384`).                                     |
-| `VITE_GITHUB_REPO_URL`  | Build-time Frontend Var                     | `https://github.com/MuhammadKarzoun/karzon-seal` | Repository URL displayed in the header and footer.                                     |
+| `VITE_GITHUB_REPO_URL`  | Build-time Frontend Var                     | `https://github.com/KarzounApps/karzon-seal` | Repository URL displayed in the header and footer.                                     |
 | `VITE_MAX_SECRET_BYTES` | Build-time Frontend Var                     | `2048`                                       | Initial client-side byte limit before `/api/health` syncs the server value.            |
 
 Never expose encryption keys in `VITE_*` variables or commit them to source control.

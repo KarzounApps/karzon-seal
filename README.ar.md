@@ -1,10 +1,10 @@
 # كرزون سيل (Karzoun Seal)
 
-**تطبيق ويب مفتوح المصدر وخالٍ تماماً من التخزين لمشاركة البيانات الحساسة عبر روابط مشفّرة ومؤقتة وذاتية الاحتواء.**
+**استخدم كرزون سيل:** [https://seal.karzoun.app/](https://seal.karzoun.app/)
 
-من تطوير **[كرزون شات (Karzoun Chat)](https://karzoun.com)** كبديل أكثر أماناً لإرسال كلمات المرور ومفاتيح الـ API ورموز الوصول عبر تطبيقات المحادثة أو البريد الإلكتروني.
+شارك كلمات المرور ومفاتيح الـ API ورموز الوصول عبر روابط مشفّرة ومؤقتة بدل إرسالها في المحادثات أو البريد. من تطوير **[كرزون شات (Karzoun Chat)](https://karzoun.com)**.
 
-**النسخة الحية:** [https://seal.karzoun.app](https://seal.karzoun.app) · **الشيفرة:** [github.com/KarzounApps/karzon-seal](https://github.com/KarzounApps/karzon-seal)
+الشيفرة منشورة حتى يقرأ أي شخص كيف يعمل التطبيق ويتحقق من أسباب الثقة. تشغيل نسخة خاصة اختياري.
 
 [English (README.md)](./README.md) · [المعمارية](./docs/ARCHITECTURE.md) · [نموذج التهديدات](./docs/THREAT_MODEL.md) · [الاستضافة الذاتية وتدوير المفاتيح](./docs/SELF_HOSTING.md) · [سياسة الأمان](./SECURITY.md)
 

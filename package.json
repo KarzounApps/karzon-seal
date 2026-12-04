@@ -1,7 +1,7 @@
 {
   "name": "karzon-seal",
   "version": "1.0.0",
-  "description": "Stateless, open-source secret sharing application with encrypted, expiring links — built by Karzoun Chat.",
+  "description": "Use Karzoun Seal at https://seal.karzoun.app/ — open source so the trust claims can be checked. Self-hosting is optional.",
   "license": "MIT",
   "homepage": "https://seal.karzoun.app",
   "repository": {

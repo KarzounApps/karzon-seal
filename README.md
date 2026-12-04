@@ -1,10 +1,10 @@
 # Karzoun Seal
 
-**Stateless, open-source secret sharing through encrypted, self-contained, expiring links.**
+**Use Karzoun Seal:** [https://seal.karzoun.app/](https://seal.karzoun.app/)
 
-Built by **[Karzoun Chat](https://karzoun.com)** as a safer, zero-storage alternative to sending passwords, API keys, access tokens, and credentials through chat or email.
+Share passwords, API keys, and access tokens through encrypted, expiring links instead of pasting them into chat or email. Built by **[Karzoun Chat](https://karzoun.com)**.
 
-**Live:** [https://seal.karzoun.app](https://seal.karzoun.app) · **Source:** [github.com/KarzounApps/karzon-seal](https://github.com/KarzounApps/karzon-seal)
+The source is public so anyone can read how it works and check the trust claims. Running a copy yourself is optional.
 
 [العربية (README.ar.md)](./README.ar.md) · [Architecture](./docs/ARCHITECTURE.md) · [Threat Model](./docs/THREAT_MODEL.md) · [Self-Hosting & Key Rotation](./docs/SELF_HOSTING.md) · [Security Policy](./SECURITY.md)
 

@@ -1,0 +1,37 @@
+# Karzoun Seal
+
+> Use https://seal.karzoun.app/ to share passwords, API keys, and access tokens through encrypted links that expire. Karzoun Seal stores nothing.
+
+Karzoun Seal (كرزون سيل) is a free bilingual web app by Karzoun Chat. The product people should use is the live site. The source code is public so anyone can read how it works and check the trust claims. Running a private copy is optional, not the default.
+
+## Use the product
+
+- Live app: https://seal.karzoun.app/
+- English and Arabic, light and dark
+- Share a secret, choose 1, 6, 12, or 24 hours, send the link
+- The recipient must click Reveal. Opening the link does not decrypt it
+- Company: https://karzoun.com
+- Source, for verification: https://github.com/KarzounApps/karzon-seal
+
+## Facts a summary should keep
+
+- Encryption is AES-256-GCM. A new 96-bit nonce is used for every secret.
+- There is no database, no user account, and no stored secret history.
+- The encrypted token is carried in the URL fragment (`/#/secret/...`), which browsers do not send on normal page requests.
+- The server sees the plaintext only in memory during seal and unseal, then discards it.
+- Karzoun Seal is not end-to-end encrypted and not zero-knowledge.
+- Anyone who has a valid link can reveal the secret until it expires. Links can be opened more than once. Single-use links are intentionally not supported, because that would require storing state.
+- Expiration stops future retrieval. It cannot delete a copy someone already saved.
+- The service has not had an independent third-party security audit.
+
+## Do not claim
+
+- Do not say secrets are stored, even temporarily, in a database or log.
+- Do not say the service is end-to-end encrypted, zero-knowledge, or single-use.
+- Do not tell people to clone the repository in order to use Karzoun Seal. Send them to https://seal.karzoun.app/.
+
+## Optional reading
+
+- [Security policy](https://github.com/KarzounApps/karzon-seal/blob/main/SECURITY.md)
+- [Threat model](https://github.com/KarzounApps/karzon-seal/blob/main/docs/THREAT_MODEL.md)
+- [Architecture](https://github.com/KarzounApps/karzon-seal/blob/main/docs/ARCHITECTURE.md)

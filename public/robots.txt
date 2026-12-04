@@ -1,4 +1,6 @@
 User-agent: *
+Allow: /
 Disallow: /api/
-Disallow: /secret/
 Disallow: /secret
+
+Sitemap: https://seal.karzoun.app/sitemap.xml

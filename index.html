@@ -4,36 +4,173 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="referrer" content="no-referrer" />
+    <title>Karzoun Seal — Encrypted secret links that expire</title>
     <meta
       name="description"
-      content="Karzoun Seal — Stateless, open-source secret sharing through encrypted, expiring links."
+      content="Share passwords and API keys with encrypted links that expire. Karzoun Seal stores no secrets, accounts, or history. By Karzoun Chat."
     />
     <meta name="author" content="Karzoun" />
     <meta name="application-name" content="Karzoun Seal" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <link rel="canonical" href="https://seal.karzoun.app/" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable description" />
     <meta property="og:site_name" content="Karzoun Seal" />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_SA" />
     <meta property="og:url" content="https://seal.karzoun.app/" />
-    <meta property="og:title" content="Karzoun Seal — Encrypted, Expiring Secret Links" />
+    <meta property="og:title" content="Karzoun Seal — Encrypted secret links that expire" />
     <meta
       property="og:description"
-      content="Stateless, open-source secret sharing through encrypted, expiring links. Built by Karzoun Chat."
+      content="Share passwords and API keys with encrypted links that expire. Nothing is stored. By Karzoun Chat."
     />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Karzoun Seal — Encrypted, Expiring Secret Links" />
+    <meta property="og:image" content="https://seal.karzoun.app/og.png" />
+    <meta property="og:image:secure_url" content="https://seal.karzoun.app/og.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Karzoun Seal. Share passwords and API keys with encrypted links that expire. seal.karzoun.app"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Karzoun" />
+    <meta name="twitter:title" content="Karzoun Seal — Encrypted secret links that expire" />
     <meta
       name="twitter:description"
-      content="Stateless, open-source secret sharing through encrypted, expiring links. Built by Karzoun Chat."
+      content="Share passwords and API keys with encrypted links that expire. Nothing is stored. By Karzoun Chat."
+    />
+    <meta name="twitter:image" content="https://seal.karzoun.app/og.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Karzoun Seal. Share passwords and API keys with encrypted links that expire."
     />
     <meta name="theme-color" content="#3078e4" />
     <link rel="icon" type="image/png" href="/favicon.png" />
-    <title>Karzoun Seal — Encrypted, Expiring Secret Links</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://karzoun.com/#organization",
+            "name": "Karzoun",
+            "url": "https://karzoun.com",
+            "brand": {
+              "@type": "Brand",
+              "name": "Karzoun Chat"
+            },
+            "sameAs": [
+              "https://karzoun.com",
+              "https://github.com/KarzounApps/karzon-seal",
+              "https://www.linkedin.com/company/karzoun-chat/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://seal.karzoun.app/#website",
+            "name": "Karzoun Seal",
+            "alternateName": ["كرزون سيل", "Karzoun Seal"],
+            "url": "https://seal.karzoun.app/",
+            "inLanguage": ["en", "ar"],
+            "publisher": { "@id": "https://karzoun.com/#organization" }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://seal.karzoun.app/#app",
+            "name": "Karzoun Seal",
+            "alternateName": "كرزون سيل",
+            "url": "https://seal.karzoun.app/",
+            "image": "https://seal.karzoun.app/og.png",
+            "applicationCategory": "SecurityApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires a modern web browser",
+            "inLanguage": ["en", "ar"],
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "publisher": { "@id": "https://karzoun.com/#organization" },
+            "description": "Karzoun Seal shares passwords, API keys, and access tokens through AES-256-GCM encrypted links that expire. It stores no secrets, accounts, or history. The source is public so the trust claims can be checked. Self-hosting is optional.",
+            "featureList": [
+              "Encrypted expiring secret links",
+              "English and Arabic",
+              "No database and no user accounts",
+              "Open source for verification"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://seal.karzoun.app/#faq",
+            "url": "https://seal.karzoun.app/",
+            "inLanguage": "en",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Karzoun Seal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Karzoun Seal is a free web app at https://seal.karzoun.app/ for sharing passwords, API keys, and access tokens through encrypted links that expire. It is made by Karzoun Chat. The source code is public so people can check how it works. Running your own copy is optional."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Karzoun Seal store my secret?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Karzoun Seal has no database, user accounts, or secret history. The encrypted token travels inside the link. The server sees the plaintext only in memory while creating or revealing a link, then discards it."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is Karzoun Seal end-to-end encrypted?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Karzoun Seal is server-encrypted with AES-256-GCM. It is not end-to-end encrypted and it is not zero-knowledge. Anyone who has the link can reveal the secret until it expires, and a link can be opened more than once."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How long do Karzoun Seal links last?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The sender chooses 1 hour, 6 hours, 12 hours, or 24 hours. After the server clock passes that time, the link is rejected."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
     <script src="/theme-init.js"></script>
   </head>
   <body
     class="min-h-screen bg-kz-surface text-kz-ink antialiased dark:bg-kz-navy dark:text-slate-100"
   >
     <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>Karzoun Seal</h1>
+        <p>
+          Share passwords, API keys, and access tokens with encrypted links that expire. Karzoun
+          Seal stores no secrets, accounts, or history. Built by Karzoun Chat.
+        </p>
+        <p lang="ar" dir="rtl">
+          شارك كلمات المرور ومفاتيح الـ API ورموز الوصول عبر روابط مشفّرة تنتهي صلاحيتها. كرزون سيل
+          لا يخزّن الأسرار ولا الحسابات ولا سجل المشاركات. من كرزون شات.
+        </p>
+        <p>
+          Use it at <a href="https://seal.karzoun.app/">https://seal.karzoun.app/</a>. The source is
+          public at
+          <a href="https://github.com/KarzounApps/karzon-seal"
+            >github.com/KarzounApps/karzon-seal</a
+          >
+          so the trust claims can be checked. Self-hosting is optional.
+        </p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
